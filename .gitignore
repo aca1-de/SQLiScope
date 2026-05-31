@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+logs/
+reports/
+*.egg-info/
+dist/
+build/
+.vscode/
+.idea/
